@@ -1,0 +1,10 @@
+node_modules/
+dist/
+work/
+src/demos/
+src/data.json
+public/*.zip
+public/foco.glb
+public/licencias.txt
+.env*
+.DS_Store
