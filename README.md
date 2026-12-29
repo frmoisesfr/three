@@ -1,38 +1,23 @@
-# Three.js Lab
+# Three.js para la web, desde cero
 
-[**Abrir el curso interactivo**](https://frmoisesfr.github.io/three/)
+Manual interactivo de Three.js en español para alumnado que conoce HTML, CSS y JavaScript y nunca ha programado en 3D. Quince capítulos, de la instalación del entorno a la publicación de un portfolio propio, más un anexo con chuleta, glosario y solución de problemas.
 
-Curso en español para estudiantes con conocimientos básicos de HTML, CSS y JavaScript. Los 15 capítulos conducen desde la primera escena hasta la publicación de un portfolio tridimensional. Incluye 30 ejemplos, 15 proyectos guiados, actividades autónomas, retos y controles interactivos.
+## Cómo verlo
 
-## Para el alumnado
+Descarga `index.html` y ábrelo en un navegador actual con la aceleración gráfica activada. Funciona sin conexión y no necesita instalación.
 
-En la web, abre **Recursos del curso** y descarga el capítulo que estés estudiando. Descomprime el ZIP y abre en VS Code una sola carpeta, por ejemplo `ejemplo-a`, `ejemplo-b` o `proyecto`. Instala Node.js 24 y ejecuta en esa carpeta
+## Qué contiene
 
-```sh
-npm ci
-npm run dev
-```
+- `index.html`: el manual completo en un solo archivo. El código de los ejemplos se edita y se ejecuta en la propia página.
+- `recursos/`: texturas, modelos GLB e imágenes que usan los ejercicios. Van en la carpeta `public` de cada proyecto.
 
-Abre la dirección local indicada en el terminal. Las prácticas emplean Three.js r188 y requieren WebGL 2 para ver todos los efectos. El manual incorpora una vista de apoyo por CPU. Los marcadores y el progreso se guardan en el navegador.
+## Versiones
 
-[Descargar el portfolio de referencia](https://frmoisesfr.github.io/three/portfolio.zip) · [Modelo de cámara Foco](https://frmoisesfr.github.io/three/foco.glb)
+Three.js 0.188.0, GSAP 3.15.1 y Vite 8.
 
-## Para editar el manual
+## Licencias
 
-Necesitas Node.js 24, npm y la utilidad `zip` de Info-ZIP. Desde la raíz del repositorio ejecuta
+- Texturas, modelos e imágenes de `recursos/`: CC0 1.0.
+- El manual incluye Three.js (MIT), GSAP (licencia estándar gratuita de GSAP), highlight.js (BSD) y las tipografías Archivo y Atkinson Hyperlegible (SIL Open Font License).
 
-```sh
-npm ci
-npm run build
-node check.mjs
-npx vite preview
-```
-
-- `src/course.js` y `src/notes.js` contienen las lecciones, actividades y pautas.
-- `lessons.mjs` define las prácticas y los proyectos descargables.
-- `model.mjs` genera la cámara Foco. El proceso de compilación reconstruye el modelo, las 45 prácticas, los ZIP y la web estática en `dist/`.
-- `work/` es una carpeta temporal que se regenera en cada compilación. Guarda tus cambios en los archivos fuente.
-
-GitHub Actions compila la rama `main` y publica `dist/` en GitHub Pages. Los archivos generados se descargan desde la web.
-
-Las prácticas contienen sus licencias. Consulta también los [créditos y licencias de la web](https://frmoisesfr.github.io/three/licencias.txt).
+Autor: Moisés Fernández Ruiz ([@frMoisesfr](https://github.com/frMoisesfr)).
